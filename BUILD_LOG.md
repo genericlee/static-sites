@@ -1,1 +1,2 @@
 - 2025-06-14: site polish & fixes
+- 2025-06-16: site polish & fixes
