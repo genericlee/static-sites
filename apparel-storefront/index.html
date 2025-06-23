@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vertex Apparel | Modern Streetwear &amp; Everyday Essentials</title>
+  <meta name="description" content="Shop Vertex Apparel for elevated streetwear and everyday essentials. Premium tees, hoodies, and outerwear with free shipping over $75." />
+  <meta name="keywords" content="streetwear, men's clothing, women's clothing, hoodies, t-shirts, online apparel store, fashion essentials" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.vertexapparel.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Vertex Apparel | Modern Streetwear &amp; Essentials" />
+  <meta property="og:description" content="Elevated streetwear and everyday essentials. Free shipping over $75." />
+  <meta property="og:url" content="https://www.vertexapparel.com/" />
+  <meta property="og:image" content="https://www.vertexapparel.com/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Vertex Apparel",
+    "url": "https://www.vertexapparel.com/",
+    "description": "Online store for modern streetwear and everyday essentials.",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Austin",
+      "addressRegion": "TX",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="announce">Free shipping on orders over $75 · 30-day returns</div>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a href="#home" class="brand">VERTEX</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#shop" class="btn btn-primary nav-cta">Cart (<span id="cart-count">0</span>)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <p class="eyebrow">New Season Drop</p>
+        <h1>Essentials, elevated.</h1>
+        <p class="lede">Premium fabrics, considered fits, and a palette that goes with everything you own.</p>
+        <a href="#shop" class="btn btn-primary">Shop the Collection</a>
+      </div>
+    </section>
+
+    <section class="section" id="shop" aria-labelledby="shop-title">
+      <div class="container">
+        <h2 id="shop-title">Best Sellers</h2>
+        <p class="section-sub">The pieces our customers reorder most.</p>
+        <div class="grid grid-4" id="product-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="collections" aria-labelledby="col-title">
+      <div class="container">
+        <h2 id="col-title">Shop by Collection</h2>
+        <div class="grid grid-3">
+          <a class="collection" href="#shop"><span>Tees</span></a>
+          <a class="collection" href="#shop"><span>Hoodies</span></a>
+          <a class="collection" href="#shop"><span>Outerwear</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container narrow">
+        <h2 id="about-title">Built to last, priced to wear</h2>
+        <p>Vertex started with a simple idea: make the staples you reach for every day better. We work directly with mills, skip the middlemen, and pass the savings to you — no seasonal markups, no gimmicks.</p>
+      </div>
+    </section>
+
+    <section class="cta-band" id="newsletter" aria-labelledby="cta-title">
+      <div class="container cta-grid">
+        <div>
+          <h2 id="cta-title">Get 10% off your first order</h2>
+          <p>Join the list for early drops and members-only pricing.</p>
+        </div>
+        <form class="lead-form inline" id="lead-form" novalidate>
+          <label class="visually-hidden" for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@email.com" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+          <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; <span id="year"></span> Vertex Apparel</p>
+      <p>Free shipping over $75 · Austin, TX</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
