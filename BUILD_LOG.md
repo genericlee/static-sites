@@ -5,3 +5,4 @@
 - 2025-06-21: tweak styles
 - 2025-06-21: tweak styles
 - 2025-06-22: site polish & fixes
+- 2025-06-24: site polish & fixes
