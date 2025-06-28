@@ -285,3 +285,4 @@
 - 2025-06-24: site polish & fixes
 - 2025-06-26: site polish & fixes
 - 2025-06-27: tweak styles
+- 2025-06-28: site polish & fixes
