@@ -1,0 +1,169 @@
+/* Shared framework stylesheet for the 50-site batch.
+   COLOR THEORY: every site sets a dominant brand hue (--brand) that establishes
+   mood/trust, plus a warm or complementary high-contrast accent (--accent) used
+   ONLY for primary CTAs. Reserving the most saturated color for buttons maximizes
+   their visual salience and click-through. Palettes are applied via a body class
+   (e.g. <body class="t-bakery">) defined at the bottom of this file. */
+:root{
+  --brand:#15324f;
+  --brand-700:#0e2236;
+  --accent:#ff7a30;
+  --accent-600:#e8631a;
+  --on-accent:#ffffff;
+  --ink:#1b2230;
+  --muted:#5c6675;
+  --bg:#ffffff;
+  --bg-alt:#f3f5f8;
+  --line:#e2e7ee;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(15,34,54,.12);
+  --max:1120px;
+  --font:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.65}
+h1,h2,h3{line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2rem,5vw,3.3rem)}
+h2{font-size:clamp(1.5rem,3.5vw,2.3rem)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.container{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+.narrow{max-width:720px}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--accent);color:var(--on-accent);padding:.6rem 1rem;z-index:100}
+.skip-link:focus{left:8px;top:8px}
+
+/* Buttons */
+.btn{display:inline-block;padding:.85rem 1.7rem;border-radius:999px;font-weight:700;cursor:pointer;border:2px solid transparent;transition:transform .15s ease,background .2s ease,box-shadow .2s ease}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn-primary{background:var(--accent);color:var(--on-accent)}
+.btn-primary:hover{background:var(--accent-600);transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+
+/* Header / nav */
+.site-header{position:sticky;top:0;z-index:50;background:var(--brand);color:#fff}
+.nav{max-width:var(--max);margin:0 auto;padding:.9rem 1.25rem;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:800;font-size:1.2rem;letter-spacing:.2px}
+.brand span{color:var(--accent)}
+.nav-menu{list-style:none;display:flex;gap:1.5rem;align-items:center;margin:0;padding:0}
+.nav-menu a{color:#e7ecf3;font-weight:600}
+.nav-menu a:hover{color:var(--accent)}
+.nav-cta{color:var(--on-accent)}
+.nav-toggle{display:none;background:none;border:0;cursor:pointer;flex-direction:column;gap:5px;padding:6px}
+.nav-toggle span{width:26px;height:3px;background:#fff;border-radius:2px}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,var(--brand),var(--brand-700));color:#fff;padding:5rem 1.25rem 4rem}
+.hero.center{text-align:center}
+.hero.center .lede{margin-left:auto;margin-right:auto}
+.hero.center .hero-actions{justify-content:center}
+.hero-inner{max-width:var(--max);margin:0 auto}
+.hero.center .hero-inner{max-width:760px}
+.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:.8rem;color:var(--accent);font-weight:700;margin:0 0 .8rem}
+.lede{font-size:1.15rem;max-width:54ch;color:rgba(255,255,255,.85)}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;margin:1.8rem 0 0}
+.hero-stats{list-style:none;display:flex;gap:2.5rem;flex-wrap:wrap;padding:0;margin:2.2rem 0 0;border-top:1px solid rgba(255,255,255,.18);padding-top:1.4rem}
+.hero-stats strong{display:block;font-size:1.7rem;color:var(--accent)}
+.hero-stats span{color:rgba(255,255,255,.8);font-size:.86rem}
+
+/* Sections */
+.section{padding:4.5rem 0}
+.section-alt{background:var(--bg-alt)}
+.section-sub{color:var(--muted);margin-top:-.3rem;margin-bottom:2rem}
+.grid{display:grid;gap:1.5rem}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);transition:transform .2s ease}
+.card:hover{transform:translateY(-4px)}
+.card h3{color:var(--brand)}
+.card p{color:var(--muted);margin:.3rem 0 0;font-size:.94rem}
+.icon{width:48px;height:48px;border-radius:12px;background:var(--bg-alt);color:var(--brand);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.3rem;margin-bottom:1rem}
+.section-alt .icon{background:#fff}
+
+/* Price cards */
+.price-card{text-align:center}
+.price-card .amt{font-size:2.1rem;font-weight:800;color:var(--accent-600);margin:.2rem 0}
+.price-card.featured{border:2px solid var(--accent)}
+
+/* Quote */
+.quote{font-style:italic;color:var(--ink)}
+.quote cite{display:block;margin-top:.8rem;font-style:normal;font-weight:700;color:var(--brand)}
+
+/* CTA band + form */
+.cta-band{background:var(--brand);color:#fff;padding:4rem 0}
+.cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.lead-form{display:grid;gap:.9rem;background:#fff;padding:1.6rem;border-radius:var(--radius);color:var(--ink)}
+.lead-form label{display:grid;gap:.35rem;font-weight:600;font-size:.92rem}
+.lead-form input,.lead-form select,.lead-form textarea{padding:.7rem .8rem;border:1px solid var(--line);border-radius:8px;font:inherit}
+.lead-form input:focus,.lead-form select:focus,.lead-form textarea:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.form-msg{margin:0;font-weight:700;color:var(--accent-600)}
+
+/* Footer */
+.site-footer{background:var(--brand-700);color:rgba(255,255,255,.65);padding:2rem 0;font-size:.9rem}
+.footer-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+
+@media(max-width:860px){.grid-3{grid-template-columns:1fr 1fr}.grid-2{grid-template-columns:1fr}.cta-grid{grid-template-columns:1fr}}
+@media(max-width:560px){
+  .grid-3{grid-template-columns:1fr}
+  .nav-toggle{display:flex}
+  .nav-menu{position:absolute;top:100%;left:0;right:0;background:var(--brand);flex-direction:column;gap:0;max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .nav-menu.open{max-height:360px}
+  .nav-menu li{width:100%;padding:.2rem 1.25rem}
+  .nav-menu li:last-child{padding-bottom:1rem}
+}
+
+/* ============================================================
+   PALETTES — dominant brand + high-contrast CTA accent (color theory)
+   ============================================================ */
+.t-bakery{--brand:#7b3f00;--brand-700:#5c2f00;--accent:#ff8c42;--accent-600:#f1731f;--on-accent:#3a1c00}
+.t-pizzeria{--brand:#8a1c1c;--brand-700:#641212;--accent:#2e8b57;--accent-600:#247046;--on-accent:#fff}
+.t-vet{--brand:#1f7a6d;--brand-700:#155a50;--accent:#ff9f43;--accent-600:#f08826;--on-accent:#3a2200}
+.t-plumbing{--brand:#14406b;--brand-700:#0e2e4d;--accent:#ff6b35;--accent-600:#e8551f;--on-accent:#fff}
+.t-accounting{--brand:#16324f;--brand-700:#0f2338;--accent:#2bb673;--accent-600:#229960;--on-accent:#fff}
+.t-photography{--brand:#1a1a1a;--brand-700:#0d0d0d;--accent:#e0a426;--accent-600:#c88c14;--on-accent:#1a1500}
+.t-florist{--brand:#6a2c5a;--brand-700:#4e2043;--accent:#8bc34a;--accent-600:#73a838;--on-accent:#1d2b0c}
+.t-gym{--brand:#111418;--brand-700:#07090b;--accent:#e63946;--accent-600:#c92532;--on-accent:#fff}
+.t-bookstore{--brand:#2d4739;--brand-700:#1f3329;--accent:#d98e04;--accent-600:#bd7a02;--on-accent:#2a1c00}
+.t-daycare{--brand:#2a9d8f;--brand-700:#1f776c;--accent:#ffb703;--accent-600:#ec9f00;--on-accent:#3a2a00}
+.t-auto{--brand:#1c2733;--brand-700:#111922;--accent:#ff5722;--accent-600:#e8430f;--on-accent:#fff}
+.t-roofing{--brand:#34495e;--brand-700:#26353f;--accent:#f39c12;--accent-600:#d9870a;--on-accent:#2a1d00}
+.t-spa{--brand:#4a6670;--brand-700:#374e56;--accent:#e9a17c;--accent-600:#db8a60;--on-accent:#3a1f10}
+.t-wedding{--brand:#5c3a4d;--brand-700:#452b3a;--accent:#d4a373;--accent-600:#c08c57;--on-accent:#33200d}
+.t-brewery{--brand:#3a2e1f;--brand-700:#291f14;--accent:#e09f3e;--accent-600:#c98826;--on-accent:#2a1c00}
+.t-winery{--brand:#4a1c2e;--brand-700:#351320;--accent:#c9a227;--accent-600:#b08c18;--on-accent:#2a2200}
+.t-cleaning{--brand:#0f7b9c;--brand-700:#0a5b74;--accent:#ffc233;--accent-600:#eaab15;--on-accent:#3a2c00}
+.t-moving{--brand:#1d3557;--brand-700:#142440;--accent:#f4a261;--accent-600:#e08c45;--on-accent:#3a1e00}
+.t-hvac{--brand:#0b3d5c;--brand-700:#082c43;--accent:#ff7b29;--accent-600:#e96414;--on-accent:#fff}
+.t-electric{--brand:#16213e;--brand-700:#0e1730;--accent:#fcbf1e;--accent-600:#e6a900;--on-accent:#2a2200}
+.t-pool{--brand:#035b8f;--brand-700:#02426a;--accent:#ffb02e;--accent-600:#ec9914;--on-accent:#3a2600}
+.t-tutoring{--brand:#2541b2;--brand-700:#1b318a;--accent:#ff8552;--accent-600:#ed6e38;--on-accent:#fff}
+.t-martial{--brand:#14110f;--brand-700:#080706;--accent:#c1121f;--accent-600:#a00d18;--on-accent:#fff}
+.t-dance{--brand:#3d1457;--brand-700:#2c0e3f;--accent:#ff4d8d;--accent-600:#ec3576;--on-accent:#fff}
+.t-music{--brand:#2b2d42;--brand-700:#1e2030;--accent:#ef8354;--accent-600:#dd6c3a;--on-accent:#fff}
+.t-bike{--brand:#1b4332;--brand-700:#123022;--accent:#f4d35e;--accent-600:#e3bd3a;--on-accent:#2a2400}
+.t-surf{--brand:#016f96;--brand-700:#015270;--accent:#ffd23f;--accent-600:#ebbc1c;--on-accent:#2a2400}
+.t-jewelry{--brand:#1a1a1a;--brand-700:#0d0d0d;--accent:#c9a227;--accent-600:#b08c18;--on-accent:#1a1500}
+.t-furniture{--brand:#4a3527;--brand-700:#36261b;--accent:#2a9d8f;--accent-600:#21806f;--on-accent:#fff}
+.t-interior{--brand:#2e2a26;--brand-700:#1f1c19;--accent:#c08552;--accent-600:#a86d3c;--on-accent:#fff}
+.t-architecture{--brand:#1f1f1f;--brand-700:#111111;--accent:#d65a31;--accent-600:#bd471f;--on-accent:#fff}
+.t-solar{--brand:#173e4a;--brand-700:#102c35;--accent:#ffb700;--accent-600:#e6a300;--on-accent:#2a2200}
+.t-property{--brand:#20354d;--brand-700:#16263a;--accent:#f08a24;--accent-600:#d8740f;--on-accent:#fff}
+.t-catering{--brand:#6b2737;--brand-700:#501c29;--accent:#f2a541;--accent-600:#e08e26;--on-accent:#3a2200}
+.t-foodtruck{--brand:#c1121f;--brand-700:#960d18;--accent:#fcbf49;--accent-600:#eaa923;--on-accent:#3a2200}
+.t-icecream{--brand:#1fb3c4;--brand-700:#178a98;--accent:#ff5d8f;--accent-600:#ec4377;--on-accent:#fff}
+.t-juice{--brand:#2a9134;--brand-700:#1f6e27;--accent:#ff6f59;--accent-600:#ec563f;--on-accent:#fff}
+.t-barber{--brand:#1a1a1a;--brand-700:#0d0d0d;--accent:#b08d57;--accent-600:#977742;--on-accent:#1a1300}
+.t-nail{--brand:#7a3b69;--brand-700:#5d2c50;--accent:#ff7eb6;--accent-600:#ee64a0;--on-accent:#3a0f29}
+.t-optometry{--brand:#15616d;--brand-700:#0f4751;--accent:#ff7d54;--accent-600:#ec6539;--on-accent:#fff}
+.t-chiro{--brand:#1d6a73;--brand-700:#144d54;--accent:#f4845f;--accent-600:#e26c45;--on-accent:#fff}
+.t-derm{--brand:#2f6f72;--brand-700:#225356;--accent:#e7a977;--accent-600:#d8915b;--on-accent:#3a2110}
+.t-pediatrics{--brand:#2196a8;--brand-700:#187384;--accent:#ffb433;--accent-600:#ec9d15;--on-accent:#3a2800}
+.t-insurance{--brand:#123c69;--brand-700:#0c2c4e;--accent:#2bb673;--accent-600:#229960;--on-accent:#fff}
+.t-mortgage{--brand:#14304d;--brand-700:#0e2238;--accent:#2bb673;--accent-600:#229960;--on-accent:#fff}
+.t-travel{--brand:#0a6e7a;--brand-700:#07515a;--accent:#ff9b42;--accent-600:#ec8324;--on-accent:#fff}
+.t-venue{--brand:#2b2233;--brand-700:#1d1724;--accent:#c9a227;--accent-600:#b08c18;--on-accent:#2a2200}
+.t-pest{--brand:#243b2f;--brand-700:#192a21;--accent:#f25c05;--accent-600:#d44e02;--on-accent:#fff}
+.t-it{--brand:#0d1b2a;--brand-700:#07111b;--accent:#00b4d8;--accent-600:#0098b8;--on-accent:#04222a}
+.t-marketing{--brand:#1b1035;--brand-700:#120a24;--accent:#ff3e6c;--accent-600:#ec2455;--on-accent:#fff}
+.t-coworking{--brand:#1f2933;--brand-700:#141c24;--accent:#ffb627;--accent-600:#ec9f0c;--on-accent:#3a2700}
