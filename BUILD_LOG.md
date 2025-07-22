@@ -301,3 +301,4 @@
 - 2025-07-16: site polish & fixes
 - 2025-07-18: site polish & fixes
 - 2025-07-20: site polish & fixes
+- 2025-07-22: site polish & fixes
