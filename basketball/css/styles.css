@@ -1,0 +1,98 @@
+/* Metro Thunder Elite (youth travel basketball)
+   Color theory: black = power/intensity (dominant), electric orange = energy/urgency.
+   Orange is the warmest, most arousing hue — ideal for "Register" CTAs that need
+   to feel time-sensitive and exciting to parents and players. */
+:root{
+  --black:#0c0c0e;
+  --black-800:#161619;
+  --orange:#ff6a13;
+  --orange-600:#e85705;
+  --steel:#2a2a30;
+  --ink:#15151a;
+  --muted:#6a6a73;
+  --bg:#ffffff;
+  --bg-alt:#f3f3f5;
+  --line:#e2e2e6;
+  --radius:12px;
+  --shadow:0 10px 28px rgba(0,0,0,.12);
+  --max:1140px;
+  --font:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.6}
+h1,h2,h3{line-height:1.1;margin:0 0 .5em;text-transform:uppercase;letter-spacing:.01em}
+h1{font-size:clamp(2.3rem,6vw,4rem)}
+h2{font-size:clamp(1.6rem,3.5vw,2.4rem)}
+a{color:inherit;text-decoration:none}
+.container{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--orange);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip-link:focus{left:8px;top:8px}
+
+.btn{display:inline-block;padding:.9rem 1.8rem;border-radius:6px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;border:2px solid transparent;transition:transform .15s ease,background .2s ease,box-shadow .2s ease}
+.btn:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover{background:var(--orange-600);transform:translateY(-2px);box-shadow:0 8px 18px rgba(255,106,19,.45)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+
+.site-header{position:sticky;top:0;z-index:50;background:var(--black);color:#fff}
+.nav{max-width:var(--max);margin:0 auto;padding:.9rem 1.25rem;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:900;font-size:1.1rem;letter-spacing:.12em}
+.brand span{color:var(--orange)}
+.nav-menu{list-style:none;display:flex;gap:1.5rem;align-items:center;margin:0;padding:0}
+.nav-menu a{color:#e6e6ea;font-weight:700;font-size:.92rem;text-transform:uppercase;letter-spacing:.03em}
+.nav-menu a:hover{color:var(--orange)}
+.nav-cta{color:#fff}
+.nav-toggle{display:none;background:none;border:0;cursor:pointer;flex-direction:column;gap:5px;padding:6px}
+.nav-toggle span{width:26px;height:3px;background:#fff;border-radius:2px}
+
+.hero{background:linear-gradient(135deg,var(--black),var(--steel));color:#fff;padding:5rem 1.25rem 4rem;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;background:radial-gradient(circle,rgba(255,106,19,.35),transparent 70%)}
+.hero-inner{max-width:var(--max);margin:0 auto;position:relative}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;color:var(--orange);font-weight:800;margin:0 0 .8rem}
+.lede{font-size:1.15rem;max-width:52ch;color:#cfcfd6}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;margin:1.8rem 0}
+.hero-stats{list-style:none;display:flex;gap:2.5rem;flex-wrap:wrap;padding:0;margin:2.5rem 0 0;border-top:1px solid rgba(255,255,255,.15);padding-top:1.5rem}
+.hero-stats strong{display:block;font-size:1.9rem;color:var(--orange)}
+.hero-stats span{color:#bcbcc4;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+
+.section{padding:4.5rem 0}
+.section-alt{background:var(--bg-alt)}
+.grid{display:grid;gap:1.5rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);transition:transform .2s ease}
+.card:hover{transform:translateY(-4px)}
+.card h3{color:var(--black)}
+.card p{text-transform:none;font-weight:400}
+
+.agent{text-align:center}
+.avatar{width:72px;height:72px;border-radius:50%;background:var(--black);color:var(--orange);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.3rem;margin:0 auto 1rem}
+
+.schedule{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.schedule th,.schedule td{text-align:left;padding:.9rem 1.1rem;border-bottom:1px solid var(--line)}
+.schedule th{background:var(--black);color:#fff;text-transform:uppercase;font-size:.82rem;letter-spacing:.05em}
+.schedule td{text-transform:none}
+.schedule tr:last-child td{border-bottom:0}
+
+.cta-band{background:var(--black);color:#fff;padding:4rem 0}
+.cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.lead-form{display:grid;gap:.9rem;background:#fff;padding:1.6rem;border-radius:var(--radius);color:var(--ink)}
+.lead-form label{display:grid;gap:.35rem;font-weight:700;font-size:.9rem;text-transform:uppercase;letter-spacing:.03em}
+.lead-form input{padding:.7rem .8rem;border:1px solid var(--line);border-radius:6px;font:inherit;text-transform:none}
+.lead-form input:focus{outline:2px solid var(--orange);border-color:var(--orange)}
+.form-msg{margin:0;font-weight:700;color:var(--orange-600);text-transform:none}
+
+.site-footer{background:#050506;color:#8a8a93;padding:2rem 0;font-size:.9rem}
+.footer-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.footer-grid p{text-transform:none}
+
+@media(max-width:860px){.grid-3{grid-template-columns:1fr}.cta-grid{grid-template-columns:1fr}}
+@media(max-width:640px){
+  .nav-toggle{display:flex}
+  .nav-menu{position:absolute;top:100%;left:0;right:0;background:var(--black);flex-direction:column;gap:0;max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .nav-menu.open{max-height:360px}
+  .nav-menu li{width:100%;padding:.2rem 1.25rem}
+  .nav-menu li:last-child{padding-bottom:1rem}
+  .schedule{font-size:.9rem}
+}
