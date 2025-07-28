@@ -306,3 +306,4 @@
 - 2025-07-23: tweak styles
 - 2025-07-24: site polish & fixes
 - 2025-07-26: site polish & fixes
+- 2025-07-27: tweak styles
