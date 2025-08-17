@@ -44,3 +44,4 @@
 - 2025-08-11: site polish & fixes
 - 2025-08-13: site polish & fixes
 - 2025-08-15: site polish & fixes
+- 2025-08-17: site polish & fixes
