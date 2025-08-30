@@ -53,3 +53,4 @@
 - 2025-08-28: tweak styles
 - 2025-08-28: tweak styles
 - 2025-08-29: site polish & fixes
+- 2025-08-30: tweak styles
