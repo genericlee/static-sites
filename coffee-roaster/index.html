@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ember &amp; Oak Coffee | Small-Batch Specialty Coffee Roasters</title>
+  <meta name="description" content="Ember &amp; Oak roasts small-batch specialty coffee and ships it fresh. Single-origin beans, espresso blends, and subscriptions delivered to your door." />
+  <meta name="keywords" content="specialty coffee, coffee roaster, single origin coffee, fresh roasted beans, coffee subscription, espresso blend" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.emberandoak.coffee/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ember &amp; Oak Coffee | Small-Batch Specialty Roasters" />
+  <meta property="og:description" content="Fresh small-batch single-origin beans and blends, shipped to your door." />
+  <meta property="og:url" content="https://www.emberandoak.coffee/" />
+  <meta property="og:image" content="https://www.emberandoak.coffee/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Ember & Oak Coffee",
+    "url": "https://www.emberandoak.coffee/",
+    "servesCuisine": "Coffee",
+    "priceRange": "$$",
+    "description": "Small-batch specialty coffee roaster and online shop."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a href="#home" class="brand">Ember <span>&amp; Oak</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#shop">Shop Beans</a></li>
+        <li><a href="#process">Our Roast</a></li>
+        <li><a href="#sub">Subscription</a></li>
+        <li><a href="#shop" class="btn btn-primary nav-cta">Shop Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <p class="eyebrow">Roasted to order, shipped within 24 hours</p>
+        <h1>Coffee with a sense of place.</h1>
+        <p class="lede">We source transparently, roast in small batches, and ship at peak freshness so every cup tastes like it should.</p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn btn-primary">Shop Fresh Beans</a>
+          <a href="#sub" class="btn btn-ghost">Start a Subscription</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="shop" aria-labelledby="shop-title">
+      <div class="container">
+        <h2 id="shop-title">This Month's Roasts</h2>
+        <p class="section-sub">Rotating single origins and house blends.</p>
+        <div class="grid grid-3" id="bean-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="process" aria-labelledby="proc-title">
+      <div class="container">
+        <h2 id="proc-title">From Cherry to Cup</h2>
+        <ol class="steps">
+          <li><span class="num">1</span><div><h3>Source</h3><p>Direct relationships with growers who farm with care.</p></div></li>
+          <li><span class="num">2</span><div><h3>Roast</h3><p>Small batches profiled to highlight each origin's character.</p></div></li>
+          <li><span class="num">3</span><div><h3>Ship</h3><p>Packed within 24 hours of roasting and on its way to you.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cta-band" id="sub" aria-labelledby="cta-title">
+      <div class="container cta-grid">
+        <div>
+          <h2 id="cta-title">Never run out again</h2>
+          <p>Set your bag size and cadence — pause or cancel anytime.</p>
+        </div>
+        <form class="lead-form" id="lead-form" novalidate>
+          <label for="email">Email<input type="email" id="email" name="email" required /></label>
+          <label for="freq">Delivery frequency
+            <select id="freq" name="freq" required>
+              <option value="">Choose…</option>
+              <option>Weekly</option><option>Every 2 weeks</option><option>Monthly</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-primary">Start Subscription</button>
+          <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; <span id="year"></span> Ember &amp; Oak Coffee</p>
+      <p>Roastery: 19 Kiln Lane, Portland, OR</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
