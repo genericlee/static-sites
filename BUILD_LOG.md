@@ -333,3 +333,4 @@
 - 2025-09-04: site polish & fixes
 - 2025-09-05: tweak styles
 - 2025-09-06: site polish & fixes
+- 2025-09-07: tweak styles
