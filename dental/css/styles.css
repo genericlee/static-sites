@@ -1,0 +1,93 @@
+/* BrightSmile Dental
+   Color theory: cyan/teal = clean, calm, trustworthy (health-care convention) as the
+   dominant; coral is the warm complement that signals safety and urgency on the
+   "Book Appointment" CTA, lifting click-through against the cool palette. */
+:root{
+  --teal:#0e8f9c;
+  --teal-700:#0a6f7a;
+  --cyan:#d6f1f4;
+  --coral:#ff6f61;
+  --coral-600:#ec5648;
+  --ink:#15323a;
+  --muted:#5e7178;
+  --bg:#ffffff;
+  --bg-alt:#eef8fa;
+  --line:#d6e7ea;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(14,143,156,.14);
+  --max:1120px;
+  --font:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.6}
+h1,h2,h3{line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,5vw,3.3rem)}
+h2{font-size:clamp(1.6rem,3.5vw,2.3rem)}
+a{color:inherit;text-decoration:none}
+.container{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+.narrow{max-width:760px}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--coral);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip-link:focus{left:8px;top:8px}
+
+.btn{display:inline-block;padding:.85rem 1.7rem;border-radius:999px;font-weight:700;cursor:pointer;border:2px solid transparent;transition:transform .15s ease,background .2s ease,box-shadow .2s ease}
+.btn:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.btn-primary{background:var(--coral);color:#fff}
+.btn-primary:hover{background:var(--coral-600);transform:translateY(-2px);box-shadow:0 8px 18px rgba(255,111,97,.4)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+
+.site-header{position:sticky;top:0;z-index:50;background:var(--teal);color:#fff}
+.nav{max-width:var(--max);margin:0 auto;padding:.9rem 1.25rem;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:800;font-size:1.2rem}
+.brand span{color:var(--cyan)}
+.nav-menu{list-style:none;display:flex;gap:1.5rem;align-items:center;margin:0;padding:0}
+.nav-menu a{color:#e6f6f8;font-weight:600}
+.nav-menu a:hover{color:#fff}
+.nav-cta{color:#fff}
+.nav-toggle{display:none;background:none;border:0;cursor:pointer;flex-direction:column;gap:5px;padding:6px}
+.nav-toggle span{width:26px;height:3px;background:#fff;border-radius:2px}
+
+.hero{background:linear-gradient(135deg,var(--teal),var(--teal-700));color:#fff;padding:5rem 1.25rem 4rem}
+.hero-inner{max-width:var(--max);margin:0 auto}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;color:var(--cyan);font-weight:700;margin:0 0 .8rem}
+.lede{font-size:1.15rem;max-width:52ch;color:#dcf2f5}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;margin:1.8rem 0}
+.hero-stats{list-style:none;display:flex;gap:2.5rem;flex-wrap:wrap;padding:0;margin:2.5rem 0 0;border-top:1px solid rgba(255,255,255,.2);padding-top:1.5rem}
+.hero-stats strong{display:block;font-size:1.7rem;color:#fff}
+.hero-stats span{color:#cdeef1;font-size:.88rem}
+
+.section{padding:4.5rem 0}
+.section-alt{background:var(--bg-alt)}
+.grid{display:grid;gap:1.5rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);transition:transform .2s ease}
+.card:hover{transform:translateY(-4px)}
+.card h3{color:var(--teal-700)}
+.svc .icon{width:48px;height:48px;border-radius:12px;background:var(--cyan);color:var(--teal-700);display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:1rem}
+.svc p{color:var(--muted);font-size:.92rem;margin:.2rem 0 0}
+
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.4rem 1.1rem;margin-bottom:.8rem}
+.faq summary{cursor:pointer;font-weight:700;padding:.7rem 0;color:var(--teal-700)}
+.faq p{color:var(--muted);margin:0 0 .9rem}
+
+.cta-band{background:var(--teal);color:#fff;padding:4rem 0}
+.cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.lead-form{display:grid;gap:.9rem;background:#fff;padding:1.6rem;border-radius:var(--radius);color:var(--ink)}
+.lead-form label{display:grid;gap:.35rem;font-weight:600;font-size:.92rem}
+.lead-form input,.lead-form select{padding:.7rem .8rem;border:1px solid var(--line);border-radius:8px;font:inherit}
+.lead-form input:focus,.lead-form select:focus{outline:2px solid var(--coral);border-color:var(--coral)}
+.form-msg{margin:0;font-weight:600;color:var(--coral-600)}
+
+.site-footer{background:var(--teal-700);color:#bfe5e9;padding:2rem 0;font-size:.9rem}
+.footer-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+
+@media(max-width:860px){.grid-3{grid-template-columns:1fr 1fr}.cta-grid{grid-template-columns:1fr}}
+@media(max-width:560px){
+  .grid-3{grid-template-columns:1fr}
+  .nav-toggle{display:flex}
+  .nav-menu{position:absolute;top:100%;left:0;right:0;background:var(--teal);flex-direction:column;gap:0;max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .nav-menu.open{max-height:340px}
+  .nav-menu li{width:100%;padding:.2rem 1.25rem}
+  .nav-menu li:last-child{padding-bottom:1rem}
+}
