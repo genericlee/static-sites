@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrightSmile Dental | Family &amp; Cosmetic Dentistry</title>
+  <meta name="description" content="BrightSmile Dental provides gentle family, cosmetic, and emergency dentistry. New patients welcome — book your cleaning or whitening appointment online today." />
+  <meta name="keywords" content="dentist, family dentistry, cosmetic dentistry, teeth whitening, dental cleaning, emergency dentist, dentist near me" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.brightsmiledental.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="BrightSmile Dental | Family &amp; Cosmetic Dentistry" />
+  <meta property="og:description" content="Gentle family, cosmetic, and emergency dentistry. New patients welcome." />
+  <meta property="og:url" content="https://www.brightsmiledental.com/" />
+  <meta property="og:image" content="https://www.brightsmiledental.com/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "BrightSmile Dental",
+    "url": "https://www.brightsmiledental.com/",
+    "telephone": "+1-555-0166",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "210 Wellness Way",
+      "addressLocality": "Cary",
+      "addressRegion": "NC",
+      "postalCode": "27513",
+      "addressCountry": "US"
+    },
+    "openingHours": "Mo-Fr 08:00-17:00"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a href="#home" class="brand">Bright<span>Smile</span> Dental</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#book" class="btn btn-primary nav-cta">Book Appointment</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <p class="eyebrow">Now accepting new patients</p>
+        <h1>Dentistry that keeps you smiling.</h1>
+        <p class="lede">Gentle, modern care for the whole family — from routine cleanings to cosmetic makeovers — in a calm, judgment-free office.</p>
+        <div class="hero-actions">
+          <a href="#book" class="btn btn-primary">Book an Appointment</a>
+          <a href="#services" class="btn btn-ghost">Our Services</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>4.9★</strong><span>1,800+ reviews</span></li>
+          <li><strong>Same-day</strong><span>emergency visits</span></li>
+          <li><strong>0%</strong><span>financing available</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <h2 id="services-title">Our Services</h2>
+        <div class="grid grid-3" id="service-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <h2 id="why-title">Why Patients Choose BrightSmile</h2>
+        <div class="grid grid-3">
+          <article class="card"><h3>Painless &amp; gentle</h3><p>Modern anesthesia and a calm team that takes the anxiety out of the chair.</p></article>
+          <article class="card"><h3>Transparent pricing</h3><p>Clear estimates up front and flexible financing — no surprise bills.</p></article>
+          <article class="card"><h3>Most insurance accepted</h3><p>We file for you and maximize your benefits.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container narrow">
+        <h2 id="faq-title">Common Questions</h2>
+        <div class="faq" id="faq-list"></div>
+      </div>
+    </section>
+
+    <section class="cta-band" id="book" aria-labelledby="cta-title">
+      <div class="container cta-grid">
+        <div>
+          <h2 id="cta-title">Request your visit</h2>
+          <p>Tell us a good time and our front desk will confirm within one business day.</p>
+        </div>
+        <form class="lead-form" id="lead-form" novalidate>
+          <label for="name">Name<input type="text" id="name" name="name" required /></label>
+          <label for="phone">Phone<input type="tel" id="phone" name="phone" required /></label>
+          <label for="reason">Reason
+            <select id="reason" name="reason" required>
+              <option value="">Choose…</option>
+              <option>Cleaning / Checkup</option><option>Whitening</option>
+              <option>Emergency</option><option>Other</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-primary">Request Appointment</button>
+          <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; <span id="year"></span> BrightSmile Dental</p>
+      <p>210 Wellness Way, Cary, NC &middot; (555) 016-6000</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
