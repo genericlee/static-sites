@@ -76,3 +76,4 @@
 - 2025-09-23: tweak styles
 - 2025-09-24: site polish & fixes
 - 2025-09-25: tweak styles
+- 2025-09-26: site polish & fixes
