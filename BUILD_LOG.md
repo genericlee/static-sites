@@ -349,3 +349,4 @@
 - 2025-09-22: site polish & fixes
 - 2025-09-24: site polish & fixes
 - 2025-09-26: site polish & fixes
+- 2025-09-27: tweak styles
