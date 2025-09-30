@@ -80,3 +80,4 @@
 - 2025-09-28: site polish & fixes
 - 2025-09-29: tweak styles
 - 2025-09-29: tweak styles
+- 2025-09-30: site polish & fixes
