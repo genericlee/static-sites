@@ -85,3 +85,4 @@
 - 2025-10-01: tweak styles
 - 2025-10-02: site polish & fixes
 - 2025-10-03: tweak styles
+- 2025-10-03: tweak styles
