@@ -95,3 +95,4 @@
 - 2025-10-10: site polish & fixes
 - 2025-10-12: site polish & fixes
 - 2025-10-14: site polish & fixes
+- 2025-10-16: site polish & fixes
