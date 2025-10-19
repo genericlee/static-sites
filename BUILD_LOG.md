@@ -365,3 +365,4 @@
 - 2025-10-16: site polish & fixes
 - 2025-10-18: site polish & fixes
 - 2025-10-19: tweak styles
+- 2025-10-19: tweak styles
