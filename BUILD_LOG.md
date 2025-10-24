@@ -101,3 +101,4 @@
 - 2025-10-21: tweak styles
 - 2025-10-21: tweak styles
 - 2025-10-22: site polish & fixes
+- 2025-10-24: site polish & fixes
