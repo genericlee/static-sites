@@ -104,3 +104,4 @@
 - 2025-10-24: site polish & fixes
 - 2025-10-26: site polish & fixes
 - 2025-10-27: tweak styles
+- 2025-10-28: site polish & fixes
