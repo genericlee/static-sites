@@ -110,3 +110,4 @@
 - 2025-11-01: site polish & fixes
 - 2025-11-03: site polish & fixes
 - 2025-11-05: site polish & fixes
+- 2025-11-07: site polish & fixes
