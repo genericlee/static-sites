@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumière Hair Studio | Salon, Color &amp; Styling Experts</title>
+  <meta name="description" content="Lumière Hair Studio offers expert cuts, balayage, color, and bridal styling. Book your appointment with our award-winning stylists today." />
+  <meta name="keywords" content="hair salon, balayage, hair color, haircut, bridal hair, hair stylist near me, blowout" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.lumierehair.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lumière Hair Studio | Salon, Color &amp; Styling Experts" />
+  <meta property="og:description" content="Expert cuts, color, and bridal styling from award-winning stylists." />
+  <meta property="og:url" content="https://www.lumierehair.com/" />
+  <meta property="og:image" content="https://www.lumierehair.com/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Lumière Hair Studio",
+    "image": "https://www.lumierehair.com/og-image.jpg",
+    "url": "https://www.lumierehair.com/",
+    "telephone": "+1-555-0188",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "44 Magnolia Avenue",
+      "addressLocality": "Brookhaven",
+      "addressRegion": "NY",
+      "postalCode": "11719",
+      "addressCountry": "US"
+    },
+    "openingHours": "Tu-Sa 09:00-19:00"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a href="#home" class="brand">Lumière <span>Hair Studio</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#stylists">Stylists</a></li>
+        <li><a href="#book" class="btn btn-primary nav-cta">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <p class="eyebrow">Award-winning color &amp; styling</p>
+        <h1>Hair that turns heads, care that brings you back.</h1>
+        <p class="lede">From lived-in balayage to red-carpet blowouts, our stylists craft a look that's unmistakably you.</p>
+        <div class="hero-actions">
+          <a href="#book" class="btn btn-primary">Book an Appointment</a>
+          <a href="#services" class="btn btn-ghost">View Services</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <h2 id="services-title">Services &amp; Pricing</h2>
+        <p class="section-sub">Transparent pricing, no surprises.</p>
+        <div class="grid grid-2" id="service-list"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 id="gallery-title">The Lookbook</h2>
+        <div class="gallery" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="stylists" aria-labelledby="stylists-title">
+      <div class="container">
+        <h2 id="stylists-title">Meet Our Stylists</h2>
+        <div class="grid grid-3">
+          <article class="card agent"><div class="avatar" aria-hidden="true">IV</div><h3>Ivy Laurent</h3><p>Master Colorist</p></article>
+          <article class="card agent"><div class="avatar" aria-hidden="true">RM</div><h3>Renée Moss</h3><p>Bridal Specialist</p></article>
+          <article class="card agent"><div class="avatar" aria-hidden="true">JC</div><h3>Jules Cain</h3><p>Cut &amp; Texture</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" id="book" aria-labelledby="cta-title">
+      <div class="container cta-grid">
+        <div>
+          <h2 id="cta-title">Book your chair</h2>
+          <p>Reserve a time and we'll confirm within the hour during salon hours.</p>
+        </div>
+        <form class="lead-form" id="lead-form" novalidate>
+          <label for="name">Name<input type="text" id="name" name="name" required /></label>
+          <label for="email">Email<input type="email" id="email" name="email" required /></label>
+          <label for="service">Service
+            <select id="service" name="service" required>
+              <option value="">Choose…</option>
+              <option>Cut &amp; Style</option>
+              <option>Color / Balayage</option>
+              <option>Bridal</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-primary">Request Appointment</button>
+          <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; <span id="year"></span> Lumière Hair Studio</p>
+      <p>44 Magnolia Avenue, Brookhaven, NY &middot; (555) 018-8000</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
