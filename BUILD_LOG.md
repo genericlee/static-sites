@@ -115,3 +115,4 @@
 - 2025-11-11: site polish & fixes
 - 2025-11-13: site polish & fixes
 - 2025-11-15: site polish & fixes
+- 2025-11-17: site polish & fixes
