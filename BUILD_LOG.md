@@ -118,3 +118,4 @@
 - 2025-11-17: site polish & fixes
 - 2025-11-19: site polish & fixes
 - 2025-11-21: site polish & fixes
+- 2025-11-22: tweak styles
