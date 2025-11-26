@@ -122,3 +122,4 @@
 - 2025-11-22: tweak styles
 - 2025-11-23: site polish & fixes
 - 2025-11-25: site polish & fixes
+- 2025-11-26: tweak styles
