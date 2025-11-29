@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Portfolio — 10 Static Sites</title>
+  <meta name="description" content="A portfolio of 10 static websites built with separated HTML, CSS, and JavaScript, each with a color-theory palette and SEO optimization." />
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root{--ink:#16181d;--muted:#5c6470;--bg:#f6f7f9;--line:#e3e7ec;--accent:#2563eb}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Segoe UI',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+    .wrap{max-width:1080px;margin:0 auto;padding:3rem 1.25rem}
+    h1{font-size:clamp(1.9rem,4vw,2.8rem);margin:0 0 .3rem}
+    .sub{color:var(--muted);margin:0 0 2.5rem;max-width:60ch}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem}
+    .card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.4rem;text-decoration:none;color:inherit;transition:transform .15s ease,box-shadow .2s ease}
+    .card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.09)}
+    .swatch{height:8px;border-radius:6px;margin-bottom:1rem}
+    .card h2{font-size:1.15rem;margin:0 0 .25rem}
+    .card p{color:var(--muted);font-size:.9rem;margin:0}
+    .tag{display:inline-block;margin-top:.8rem;font-size:.78rem;color:var(--accent);font-weight:700}
+    footer{color:var(--muted);font-size:.85rem;margin-top:2.5rem}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Website Portfolio</h1>
+    <p class="sub">Sixty static sites — each fully self-contained with its own separated HTML, CSS, and JavaScript (<code>index.html</code> + <code>css/styles.css</code> + <code>js/script.js</code>), a palette chosen with color theory to maximize click-through, and on-page SEO (meta tags, Open Graph, and JSON-LD schema). No shared dependencies — every folder works on its own.</p>
+    <h2 style="font-size:1.1rem;margin:0 0 1rem;color:#16181d">Original ten</h2>
+    <div class="grid">
+      <a class="card" href="real-estate/index.html"><div class="swatch" style="background:linear-gradient(90deg,#0a1f3c,#c9a227)"></div><h2>Crest &amp; Co. Realty</h2><p>Real estate brokerage</p><span class="tag">Navy + Gold →</span></a>
+      <a class="card" href="hair-salon/index.html"><div class="swatch" style="background:linear-gradient(90deg,#3d1b4f,#e8a08d)"></div><h2>Lumière Hair Studio</h2><p>Hair salon</p><span class="tag">Plum + Rose-gold →</span></a>
+      <a class="card" href="trim-wholesaler/index.html"><div class="swatch" style="background:linear-gradient(90deg,#1f2933,#f5a623)"></div><h2>NorthThread Trims</h2><p>Apparel trim wholesaler</p><span class="tag">Slate + Amber →</span></a>
+      <a class="card" href="apparel-storefront/index.html"><div class="swatch" style="background:linear-gradient(90deg,#0f0f10,#ff5a5f)"></div><h2>Vertex Apparel</h2><p>Apparel storefront</p><span class="tag">Mono + Coral →</span></a>
+      <a class="card" href="basketball/index.html"><div class="swatch" style="background:linear-gradient(90deg,#0c0c0e,#ff6a13)"></div><h2>Metro Thunder Elite</h2><p>Youth travel basketball</p><span class="tag">Black + Orange →</span></a>
+      <a class="card" href="coffee-roaster/index.html"><div class="swatch" style="background:linear-gradient(90deg,#3a2418,#0fb5a4)"></div><h2>Ember &amp; Oak Coffee</h2><p>Specialty coffee roaster</p><span class="tag">Espresso + Teal →</span></a>
+      <a class="card" href="dental/index.html"><div class="swatch" style="background:linear-gradient(90deg,#0e8f9c,#ff6f61)"></div><h2>BrightSmile Dental</h2><p>Family &amp; cosmetic dentistry</p><span class="tag">Teal + Coral →</span></a>
+      <a class="card" href="landscaping/index.html"><div class="swatch" style="background:linear-gradient(90deg,#1f5130,#a4d63c)"></div><h2>GreenScape</h2><p>Lawn care &amp; landscaping</p><span class="tag">Forest + Lime →</span></a>
+      <a class="card" href="yoga/index.html"><div class="swatch" style="background:linear-gradient(90deg,#7a8c6d,#c96f4a)"></div><h2>Stillpoint Yoga</h2><p>Yoga studio</p><span class="tag">Sage + Terracotta →</span></a>
+      <a class="card" href="law-firm/index.html"><div class="swatch" style="background:linear-gradient(90deg,#10203a,#c2a14d)"></div><h2>Sterling &amp; Vance LLP</h2><p>Law firm</p><span class="tag">Navy + Gold →</span></a>
+    </div>
+
+    <h2 style="font-size:1.1rem;margin:2.5rem 0 1rem;color:#16181d">Fifty more</h2>
+    <div class="grid">
+      <a class="card" href="bakery/index.html"><div class="swatch" style="background:linear-gradient(90deg,#7b3f00,#ff8c42)"></div><h2>Golden Crust Bakery</h2><p>Artisan bakery</p><span class="tag">Brown + Tangerine →</span></a>
+      <a class="card" href="pizzeria/index.html"><div class="swatch" style="background:linear-gradient(90deg,#8a1c1c,#2e8b57)"></div><h2>Vesuvio Pizzeria</h2><p>Wood-fired pizza</p><span class="tag">Red + Green →</span></a>
+      <a class="card" href="veterinary/index.html"><div class="swatch" style="background:linear-gradient(90deg,#1f7a6d,#ff9f43)"></div><h2>PawCare Veterinary</h2><p>Vet clinic</p><span class="tag">Teal + Amber →</span></a>
+      <a class="card" href="plumbing/index.html"><div class="swatch" style="background:linear-gradient(90deg,#14406b,#ff6b35)"></div><h2>FlowRight Plumbing</h2><p>Plumber</p><span class="tag">Blue + Orange →</span></a>
+      <a class="card" href="accounting/index.html"><div class="swatch" style="background:linear-gradient(90deg,#16324f,#2bb673)"></div><h2>LedgerLine CPA</h2><p>Accounting</p><span class="tag">Navy + Green →</span></a>
+      <a class="card" href="photography/index.html"><div class="swatch" style="background:linear-gradient(90deg,#1a1a1a,#e0a426)"></div><h2>Aperture Studio</h2><p>Photography</p><span class="tag">Black + Gold →</span></a>
+      <a class="card" href="florist/index.html"><div class="swatch" style="background:linear-gradient(90deg,#6a2c5a,#8bc34a)"></div><h2>Petal &amp; Vine</h2><p>Florist</p><span class="tag">Plum + Green →</span></a>
+      <a class="card" href="gym/index.html"><div class="swatch" style="background:linear-gradient(90deg,#111418,#e63946)"></div><h2>IronForge Fitness</h2><p>Gym</p><span class="tag">Black + Red →</span></a>
+      <a class="card" href="bookstore/index.html"><div class="swatch" style="background:linear-gradient(90deg,#2d4739,#d98e04)"></div><h2>Margin &amp; Spine</h2><p>Bookstore</p><span class="tag">Green + Amber →</span></a>
+      <a class="card" href="daycare/index.html"><div class="swatch" style="background:linear-gradient(90deg,#2a9d8f,#ffb703)"></div><h2>Little Sprouts</h2><p>Daycare</p><span class="tag">Teal + Yellow →</span></a>
+      <a class="card" href="auto-repair/index.html"><div class="swatch" style="background:linear-gradient(90deg,#1c2733,#ff5722)"></div><h2>Apex Auto Repair</h2><p>Auto repair</p><span class="tag">Charcoal + Orange →</span></a>
+      <a class="card" href="roofing/index.html"><div class="swatch" style="background:linear-gradient(90deg,#34495e,#f39c12)"></div><h2>Summit Roofing</h2><p>Roofing</p><span class="tag">Slate + Amber →</span></a>
+      <a class="card" href="spa/index.html"><div class="swatch" style="background:linear-gradient(90deg,#4a6670,#e9a17c)"></div><h2>Serenity Day Spa</h2><p>Day spa</p><span class="tag">Slate + Peach →</span></a>
+      <a class="card" href="wedding-planner/index.html"><div class="swatch" style="background:linear-gradient(90deg,#5c3a4d,#d4a373)"></div><h2>Eternal Vows</h2><p>Wedding planner</p><span class="tag">Mauve + Tan →</span></a>
+      <a class="card" href="brewery/index.html"><div class="swatch" style="background:linear-gradient(90deg,#3a2e1f,#e09f3e)"></div><h2>Hopworks Brewing</h2><p>Brewery</p><span class="tag">Malt + Amber →</span></a>
+      <a class="card" href="winery/index.html"><div class="swatch" style="background:linear-gradient(90deg,#4a1c2e,#c9a227)"></div><h2>Cellar 27 Winery</h2><p>Winery</p><span class="tag">Wine + Gold →</span></a>
+      <a class="card" href="cleaning/index.html"><div class="swatch" style="background:linear-gradient(90deg,#0f7b9c,#ffc233)"></div><h2>SparkleHome</h2><p>House cleaning</p><span class="tag">Cyan + Yellow →</span></a>
+      <a class="card" href="moving/index.html"><div class="swatch" style="background:linear-gradient(90deg,#1d3557,#f4a261)"></div><h2>HaulPro Movers</h2><p>Moving company</p><span class="tag">Navy + Apricot →</span></a>
+      <a class="card" href="hvac/index.html"><div class="swatch" style="background:linear-gradient(90deg,#0b3d5c,#ff7b29)"></div><h2>ClimateCore HVAC</h2><p>Heating &amp; air</p><span class="tag">Blue + Orange →</span></a>
+      <a class="card" href="electrician/index.html"><div class="swatch" style="background:linear-gradient(90deg,#16213e,#fcbf1e)"></div><h2>VoltEdge Electric</h2><p>Electrician</p><span class="tag">Navy + Yellow →</span></a>
+      <a class="card" href="pool-service/index.html"><div class="swatch" style="background:linear-gradient(90deg,#035b8f,#ffb02e)"></div><h2>BlueWave Pools</h2><p>Pool service</p><span class="tag">Blue + Amber →</span></a>
+      <a class="card" href="tutoring/index.html"><div class="swatch" style="background:linear-gradient(90deg,#2541b2,#ff8552)"></div><h2>BrightPath Tutoring</h2><p>Tutoring</p><span class="tag">Blue + Coral →</span></a>
+      <a class="card" href="martial-arts/index.html"><div class="swatch" style="background:linear-gradient(90deg,#14110f,#c1121f)"></div><h2>Dragon Spirit Dojo</h2><p>Martial arts</p><span class="tag">Black + Red →</span></a>
+      <a class="card" href="dance-studio/index.html"><div class="swatch" style="background:linear-gradient(90deg,#3d1457,#ff4d8d)"></div><h2>Pulse Dance Studio</h2><p>Dance studio</p><span class="tag">Purple + Pink →</span></a>
+      <a class="card" href="music-school/index.html"><div class="swatch" style="background:linear-gradient(90deg,#2b2d42,#ef8354)"></div><h2>Crescendo Music</h2><p>Music school</p><span class="tag">Ink + Coral →</span></a>
+      <a class="card" href="bike-shop/index.html"><div class="swatch" style="background:linear-gradient(90deg,#1b4332,#f4d35e)"></div><h2>GearShift Cycles</h2><p>Bike shop</p><span class="tag">Green + Yellow →</span></a>
+      <a class="card" href="surf-shop/index.html"><div class="swatch" style="background:linear-gradient(90deg,#016f96,#ffd23f)"></div><h2>Tide &amp; Salt Surf</h2><p>Surf shop</p><span class="tag">Ocean + Sun →</span></a>
+      <a class="card" href="jewelry/index.html"><div class="swatch" style="background:linear-gradient(90deg,#1a1a1a,#c9a227)"></div><h2>Lustre Fine Jewelry</h2><p>Jeweler</p><span class="tag">Black + Gold →</span></a>
+      <a class="card" href="furniture/index.html"><div class="swatch" style="background:linear-gradient(90deg,#4a3527,#2a9d8f)"></div><h2>Oakhaus Furniture</h2><p>Furniture</p><span class="tag">Walnut + Teal →</span></a>
+      <a class="card" href="interior-design/index.html"><div class="swatch" style="background:linear-gradient(90deg,#2e2a26,#c08552)"></div><h2>Form &amp; Field</h2><p>Interior design</p><span class="tag">Charcoal + Clay →</span></a>
+      <a class="card" href="architecture/index.html"><div class="swatch" style="background:linear-gradient(90deg,#1f1f1f,#d65a31)"></div><h2>Datum Architects</h2><p>Architecture</p><span class="tag">Black + Rust →</span></a>
+      <a class="card" href="solar/index.html"><div class="swatch" style="background:linear-gradient(90deg,#173e4a,#ffb700)"></div><h2>SunVolt Solar</h2><p>Solar install</p><span class="tag">Teal + Sun →</span></a>
+      <a class="card" href="property-management/index.html"><div class="swatch" style="background:linear-gradient(90deg,#20354d,#f08a24)"></div><h2>Keystone PM</h2><p>Property mgmt</p><span class="tag">Navy + Orange →</span></a>
+      <a class="card" href="catering/index.html"><div class="swatch" style="background:linear-gradient(90deg,#6b2737,#f2a541)"></div><h2>Savory Spoon</h2><p>Catering</p><span class="tag">Wine + Gold →</span></a>
+      <a class="card" href="food-truck/index.html"><div class="swatch" style="background:linear-gradient(90deg,#c1121f,#fcbf49)"></div><h2>Rolling Bites</h2><p>Food truck</p><span class="tag">Red + Yellow →</span></a>
+      <a class="card" href="ice-cream/index.html"><div class="swatch" style="background:linear-gradient(90deg,#1fb3c4,#ff5d8f)"></div><h2>Frostbite Creamery</h2><p>Ice cream</p><span class="tag">Aqua + Pink →</span></a>
+      <a class="card" href="juice-bar/index.html"><div class="swatch" style="background:linear-gradient(90deg,#2a9134,#ff6f59)"></div><h2>Pressed &amp; Co.</h2><p>Juice bar</p><span class="tag">Green + Coral →</span></a>
+      <a class="card" href="barbershop/index.html"><div class="swatch" style="background:linear-gradient(90deg,#1a1a1a,#b08d57)"></div><h2>Sharp &amp; Co. Barbers</h2><p>Barbershop</p><span class="tag">Black + Bronze →</span></a>
+      <a class="card" href="nail-salon/index.html"><div class="swatch" style="background:linear-gradient(90deg,#7a3b69,#ff7eb6)"></div><h2>Polished Nail Bar</h2><p>Nail salon</p><span class="tag">Plum + Pink →</span></a>
+      <a class="card" href="optometry/index.html"><div class="swatch" style="background:linear-gradient(90deg,#15616d,#ff7d54)"></div><h2>ClearView Eye Care</h2><p>Optometry</p><span class="tag">Teal + Coral →</span></a>
+      <a class="card" href="chiropractic/index.html"><div class="swatch" style="background:linear-gradient(90deg,#1d6a73,#f4845f)"></div><h2>AlignWell Chiropractic</h2><p>Chiropractic</p><span class="tag">Teal + Coral →</span></a>
+      <a class="card" href="dermatology/index.html"><div class="swatch" style="background:linear-gradient(90deg,#2f6f72,#e7a977)"></div><h2>Lumen Skin Clinic</h2><p>Dermatology</p><span class="tag">Teal + Sand →</span></a>
+      <a class="card" href="pediatrics/index.html"><div class="swatch" style="background:linear-gradient(90deg,#2196a8,#ffb433)"></div><h2>TinyTots Pediatrics</h2><p>Pediatrics</p><span class="tag">Cyan + Amber →</span></a>
+      <a class="card" href="insurance/index.html"><div class="swatch" style="background:linear-gradient(90deg,#123c69,#2bb673)"></div><h2>SureGuard Insurance</h2><p>Insurance</p><span class="tag">Navy + Green →</span></a>
+      <a class="card" href="mortgage/index.html"><div class="swatch" style="background:linear-gradient(90deg,#14304d,#2bb673)"></div><h2>HomeBase Mortgage</h2><p>Mortgage</p><span class="tag">Navy + Green →</span></a>
+      <a class="card" href="travel-agency/index.html"><div class="swatch" style="background:linear-gradient(90deg,#0a6e7a,#ff9b42)"></div><h2>Wander &amp; Away</h2><p>Travel agency</p><span class="tag">Teal + Orange →</span></a>
+      <a class="card" href="event-venue/index.html"><div class="swatch" style="background:linear-gradient(90deg,#2b2233,#c9a227)"></div><h2>The Grand Hall</h2><p>Event venue</p><span class="tag">Aubergine + Gold →</span></a>
+      <a class="card" href="pest-control/index.html"><div class="swatch" style="background:linear-gradient(90deg,#243b2f,#f25c05)"></div><h2>ShieldGuard Pest</h2><p>Pest control</p><span class="tag">Green + Orange →</span></a>
+      <a class="card" href="it-services/index.html"><div class="swatch" style="background:linear-gradient(90deg,#0d1b2a,#00b4d8)"></div><h2>NexGen IT</h2><p>Managed IT</p><span class="tag">Navy + Cyan →</span></a>
+      <a class="card" href="marketing-agency/index.html"><div class="swatch" style="background:linear-gradient(90deg,#1b1035,#ff3e6c)"></div><h2>Spark Digital</h2><p>Marketing agency</p><span class="tag">Indigo + Pink →</span></a>
+    </div>
+    <footer>Open any card to view the live site. Every folder is fully self-contained: <code>index.html</code> + <code>css/styles.css</code> + <code>js/script.js</code>, with no shared files.</footer>
+  </div>
+</body>
+</html>
