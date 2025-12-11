@@ -403,3 +403,4 @@
 - 2025-12-08: tweak styles
 - 2025-12-09: site polish & fixes
 - 2025-12-10: tweak styles
+- 2025-12-11: site polish & fixes
