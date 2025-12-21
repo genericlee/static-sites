@@ -140,3 +140,4 @@
 - 2025-12-16: tweak styles
 - 2025-12-17: site polish & fixes
 - 2025-12-19: site polish & fixes
+- 2025-12-20: tweak styles
