@@ -412,3 +412,4 @@
 - 2025-12-20: site polish & fixes
 - 2025-12-21: tweak styles
 - 2025-12-22: site polish & fixes
+- 2025-12-23: tweak styles
