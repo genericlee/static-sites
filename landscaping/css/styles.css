@@ -1,0 +1,95 @@
+/* GreenScape Lawn & Landscape
+   Color theory: forest green = growth/nature/health (dominant, on-brand for lawns);
+   bright lime is an analogous-but-brighter accent that reads as "fresh growth" and
+   makes the "Free Estimate" CTA the most vivid element on the page. */
+:root{
+  --forest:#1f5130;
+  --forest-700:#163c24;
+  --leaf:#3a7d44;
+  --lime:#a4d63c;
+  --lime-600:#8cc022;
+  --ink:#1c2a20;
+  --muted:#5d6b60;
+  --bg:#ffffff;
+  --bg-alt:#eef5ec;
+  --line:#d8e6d6;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(31,81,48,.14);
+  --max:1120px;
+  --font:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.6}
+h1,h2,h3{line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,5vw,3.4rem)}
+h2{font-size:clamp(1.6rem,3.5vw,2.3rem)}
+a{color:inherit;text-decoration:none}
+.container{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--lime);color:var(--forest-700);padding:.6rem 1rem;z-index:100}
+.skip-link:focus{left:8px;top:8px}
+
+.btn{display:inline-block;padding:.85rem 1.7rem;border-radius:8px;font-weight:800;cursor:pointer;border:2px solid transparent;transition:transform .15s ease,background .2s ease,box-shadow .2s ease}
+.btn:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.btn-primary{background:var(--lime);color:var(--forest-700)}
+.btn-primary:hover{background:var(--lime-600);transform:translateY(-2px);box-shadow:0 8px 18px rgba(164,214,60,.5)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+
+.site-header{position:sticky;top:0;z-index:50;background:var(--forest);color:#fff}
+.nav{max-width:var(--max);margin:0 auto;padding:.9rem 1.25rem;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:800;font-size:1.25rem}
+.brand span{color:var(--lime)}
+.nav-menu{list-style:none;display:flex;gap:1.5rem;align-items:center;margin:0;padding:0}
+.nav-menu a{color:#e4f1e2;font-weight:600}
+.nav-menu a:hover{color:var(--lime)}
+.nav-cta{color:var(--forest-700)}
+.nav-toggle{display:none;background:none;border:0;cursor:pointer;flex-direction:column;gap:5px;padding:6px}
+.nav-toggle span{width:26px;height:3px;background:#fff;border-radius:2px}
+
+.hero{background:linear-gradient(135deg,var(--forest),var(--leaf));color:#fff;padding:5rem 1.25rem 4rem}
+.hero-inner{max-width:var(--max);margin:0 auto}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;color:var(--lime);font-weight:700;margin:0 0 .8rem}
+.lede{font-size:1.15rem;max-width:52ch;color:#e0efde}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;margin:1.8rem 0}
+.hero-stats{list-style:none;display:flex;gap:2.5rem;flex-wrap:wrap;padding:0;margin:2.5rem 0 0;border-top:1px solid rgba(255,255,255,.2);padding-top:1.5rem}
+.hero-stats strong{display:block;font-size:1.8rem;color:var(--lime)}
+.hero-stats span{color:#cfe3cc;font-size:.88rem}
+
+.section{padding:4.5rem 0}
+.section-alt{background:var(--bg-alt)}
+.grid{display:grid;gap:1.5rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);transition:transform .2s ease}
+.card:hover{transform:translateY(-4px)}
+.card h3{color:var(--forest)}
+.svc .icon{width:48px;height:48px;border-radius:12px;background:var(--bg-alt);color:var(--forest);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.3rem;margin-bottom:1rem}
+.svc p{color:var(--muted);font-size:.92rem;margin:.2rem 0 0}
+
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.gallery .tile{aspect-ratio:4/3;border-radius:var(--radius);background:linear-gradient(160deg,var(--forest),var(--lime));transition:transform .2s ease}
+.gallery .tile:hover{transform:scale(1.03)}
+
+.quote{font-style:italic;color:var(--ink)}
+.quote cite{display:block;margin-top:.8rem;font-style:normal;font-weight:700;color:var(--leaf)}
+
+.cta-band{background:var(--forest);color:#fff;padding:4rem 0}
+.cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.lead-form{display:grid;gap:.9rem;background:#fff;padding:1.6rem;border-radius:var(--radius);color:var(--ink)}
+.lead-form label{display:grid;gap:.35rem;font-weight:600;font-size:.92rem}
+.lead-form input,.lead-form select{padding:.7rem .8rem;border:1px solid var(--line);border-radius:8px;font:inherit}
+.lead-form input:focus,.lead-form select:focus{outline:2px solid var(--lime-600);border-color:var(--lime-600)}
+.form-msg{margin:0;font-weight:600;color:var(--lime-600)}
+
+.site-footer{background:var(--forest-700);color:#bcd3b8;padding:2rem 0;font-size:.9rem}
+.footer-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+
+@media(max-width:860px){.grid-3{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:repeat(2,1fr)}.cta-grid{grid-template-columns:1fr}}
+@media(max-width:560px){
+  .grid-3{grid-template-columns:1fr}
+  .nav-toggle{display:flex}
+  .nav-menu{position:absolute;top:100%;left:0;right:0;background:var(--forest);flex-direction:column;gap:0;max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .nav-menu.open{max-height:340px}
+  .nav-menu li{width:100%;padding:.2rem 1.25rem}
+  .nav-menu li:last-child{padding-bottom:1rem}
+}
