@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenScape Lawn &amp; Landscape | Lawn Care &amp; Landscaping</title>
+  <meta name="description" content="GreenScape provides professional lawn care, landscape design, and seasonal cleanups. Get a free, no-obligation estimate for your yard today." />
+  <meta name="keywords" content="lawn care, landscaping, landscape design, lawn mowing, yard cleanup, lawn fertilization, landscaper near me" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.greenscapelawn.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="GreenScape Lawn &amp; Landscape | Lawn Care &amp; Landscaping" />
+  <meta property="og:description" content="Professional lawn care and landscape design. Free estimates." />
+  <meta property="og:url" content="https://www.greenscapelawn.com/" />
+  <meta property="og:image" content="https://www.greenscapelawn.com/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LandscapingBusiness",
+    "name": "GreenScape Lawn & Landscape",
+    "url": "https://www.greenscapelawn.com/",
+    "telephone": "+1-555-0177",
+    "priceRange": "$$",
+    "areaServed": "Greater Springfield",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Springfield",
+      "addressRegion": "IL",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a href="#home" class="brand">Green<span>Scape</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Our Work</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#estimate" class="btn btn-primary nav-cta">Free Estimate</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <p class="eyebrow">Licensed &amp; insured · Locally owned</p>
+        <h1>A healthier lawn, without the weekend work.</h1>
+        <p class="lede">From weekly mowing to full landscape design, GreenScape keeps your property looking its best all season long.</p>
+        <div class="hero-actions">
+          <a href="#estimate" class="btn btn-primary">Get a Free Estimate</a>
+          <a href="#services" class="btn btn-ghost">See Services</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>15 yrs</strong><span>serving the area</span></li>
+          <li><strong>900+</strong><span>happy yards</span></li>
+          <li><strong>4.8★</strong><span>average rating</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <h2 id="services-title">What We Do</h2>
+        <div class="grid grid-3" id="service-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <h2 id="work-title">Recent Projects</h2>
+        <div class="gallery" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews" aria-labelledby="rev-title">
+      <div class="container">
+        <h2 id="rev-title">What Neighbors Say</h2>
+        <div class="grid grid-3">
+          <blockquote class="card quote">“My lawn has never looked better. Reliable and friendly crew.”<cite>— Dana P.</cite></blockquote>
+          <blockquote class="card quote">“They redesigned our front beds and the curb appeal is unreal.”<cite>— Marcus L.</cite></blockquote>
+          <blockquote class="card quote">“Fair price, on time every week. Highly recommend.”<cite>— Priya S.</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" id="estimate" aria-labelledby="cta-title">
+      <div class="container cta-grid">
+        <div>
+          <h2 id="cta-title">Get your free estimate</h2>
+          <p>No pressure, no obligation — just a fair quote for your yard.</p>
+        </div>
+        <form class="lead-form" id="lead-form" novalidate>
+          <label for="name">Name<input type="text" id="name" name="name" required /></label>
+          <label for="zip">ZIP code<input type="text" id="zip" name="zip" required /></label>
+          <label for="service">Service needed
+            <select id="service" name="service" required>
+              <option value="">Choose…</option>
+              <option>Lawn maintenance</option><option>Landscape design</option>
+              <option>Seasonal cleanup</option><option>Other</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-primary">Get My Estimate</button>
+          <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; <span id="year"></span> GreenScape Lawn &amp; Landscape</p>
+      <p>Serving Greater Springfield &middot; (555) 017-7000</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
