@@ -426,3 +426,4 @@
 - 2026-01-06: tweak styles
 - 2026-01-07: site polish & fixes
 - 2026-01-09: site polish & fixes
+- 2026-01-10: tweak styles
