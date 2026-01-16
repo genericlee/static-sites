@@ -160,3 +160,4 @@
 - 2026-01-10: site polish & fixes
 - 2026-01-12: site polish & fixes
 - 2026-01-14: site polish & fixes
+- 2026-01-16: site polish & fixes
