@@ -433,3 +433,4 @@
 - 2026-01-16: tweak styles
 - 2026-01-17: site polish & fixes
 - 2026-01-19: site polish & fixes
+- 2026-01-20: tweak styles
