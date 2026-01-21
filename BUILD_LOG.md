@@ -163,3 +163,4 @@
 - 2026-01-16: site polish & fixes
 - 2026-01-18: site polish & fixes
 - 2026-01-20: site polish & fixes
+- 2026-01-21: tweak styles
