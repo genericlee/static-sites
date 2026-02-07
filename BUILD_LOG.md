@@ -449,3 +449,4 @@
 - 2026-02-03: tweak styles
 - 2026-02-04: site polish & fixes
 - 2026-02-05: tweak styles
+- 2026-02-06: site polish & fixes
