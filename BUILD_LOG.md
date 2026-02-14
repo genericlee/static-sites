@@ -179,3 +179,4 @@
 - 2026-02-09: site polish & fixes
 - 2026-02-11: site polish & fixes
 - 2026-02-13: site polish & fixes
+- 2026-02-14: tweak styles
