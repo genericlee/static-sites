@@ -202,3 +202,4 @@
 - 2026-03-07: site polish & fixes
 - 2026-03-08: tweak styles
 - 2026-03-09: site polish & fixes
+- 2026-03-10: tweak styles
