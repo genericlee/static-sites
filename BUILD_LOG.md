@@ -211,3 +211,4 @@
 - 2026-03-21: site polish & fixes
 - 2026-03-23: site polish & fixes
 - 2026-03-25: site polish & fixes
+- 2026-03-27: site polish & fixes
