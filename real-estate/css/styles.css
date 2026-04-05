@@ -1,0 +1,107 @@
+/* Crest & Co. Realty
+   Color theory: deep navy = trust/stability (dominant), gold = premium/action.
+   Gold CTA on navy is a high-contrast, warm-on-cool pairing that draws the eye
+   to clickable actions. */
+:root{
+  --navy:#0a1f3c;
+  --navy-700:#13294f;
+  --gold:#c9a227;
+  --gold-600:#b18f1d;
+  --ink:#1a2230;
+  --muted:#5c6675;
+  --bg:#ffffff;
+  --bg-alt:#f4f6f9;
+  --line:#e2e7ee;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(10,31,60,.12);
+  --max:1140px;
+  --font:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.6}
+h1,h2,h3{line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2rem,5vw,3.4rem)}
+h2{font-size:clamp(1.6rem,3.5vw,2.4rem)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.container{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--navy);padding:.6rem 1rem;z-index:100}
+.skip-link:focus{left:8px;top:8px}
+
+/* Buttons */
+.btn{display:inline-block;padding:.85rem 1.6rem;border-radius:999px;font-weight:700;cursor:pointer;border:2px solid transparent;transition:transform .15s ease,background .2s ease,box-shadow .2s ease}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn-primary{background:var(--gold);color:var(--navy)}
+.btn-primary:hover{background:var(--gold-600);transform:translateY(-2px);box-shadow:0 8px 18px rgba(201,162,39,.35)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff}
+.nav{max-width:var(--max);margin:0 auto;padding:.9rem 1.25rem;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:800;font-size:1.25rem;letter-spacing:.3px}
+.brand span{color:var(--gold)}
+.nav-menu{list-style:none;display:flex;gap:1.5rem;align-items:center;margin:0;padding:0}
+.nav-menu a{color:#e8edf5;font-weight:600}
+.nav-menu a:hover{color:var(--gold)}
+.nav-cta{color:var(--navy)}
+.nav-toggle{display:none;background:none;border:0;cursor:pointer;flex-direction:column;gap:5px;padding:6px}
+.nav-toggle span{width:26px;height:3px;background:#fff;border-radius:2px;transition:.3s}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,var(--navy),var(--navy-700) 60%,#1c3a6b);color:#fff;padding:5rem 1.25rem 4rem}
+.hero-inner{max-width:var(--max);margin:0 auto}
+.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:.8rem;color:var(--gold);font-weight:700;margin:0 0 .8rem}
+.lede{font-size:1.15rem;max-width:48ch;color:#d6deea}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;margin:1.8rem 0}
+.hero-stats{list-style:none;display:flex;gap:2.5rem;flex-wrap:wrap;padding:0;margin:2.5rem 0 0;border-top:1px solid rgba(255,255,255,.15);padding-top:1.5rem}
+.hero-stats strong{display:block;font-size:1.8rem;color:var(--gold)}
+.hero-stats span{color:#c4cedd;font-size:.9rem}
+
+/* Sections */
+.section{padding:4.5rem 0}
+.section-alt{background:var(--bg-alt)}
+.section-sub{color:var(--muted);margin-top:-.3rem;margin-bottom:2rem}
+.grid{display:grid;gap:1.5rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);transition:transform .2s ease}
+.card:hover{transform:translateY(-4px)}
+.card h3{color:var(--navy)}
+
+/* Listings */
+.listing{padding:0;overflow:hidden}
+.listing .photo{height:180px;background:linear-gradient(135deg,#23456f,#0a1f3c);position:relative}
+.listing .price{position:absolute;left:12px;bottom:12px;background:var(--gold);color:var(--navy);font-weight:800;padding:.3rem .8rem;border-radius:8px}
+.listing .body{padding:1.2rem 1.4rem}
+.listing .meta{color:var(--muted);font-size:.9rem;display:flex;gap:1rem;margin-top:.4rem}
+
+/* Agents */
+.agent{text-align:center}
+.avatar{width:72px;height:72px;border-radius:50%;background:var(--navy);color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.3rem;margin:0 auto 1rem}
+
+/* CTA band */
+.cta-band{background:var(--navy);color:#fff;padding:4rem 0}
+.cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.lead-form{display:grid;gap:.9rem;background:#fff;padding:1.6rem;border-radius:var(--radius);color:var(--ink)}
+.lead-form label{display:grid;gap:.35rem;font-weight:600;font-size:.92rem}
+.lead-form input{padding:.7rem .8rem;border:1px solid var(--line);border-radius:8px;font:inherit}
+.lead-form input:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.form-msg{margin:0;font-weight:600;color:var(--gold-600)}
+
+/* Footer */
+.site-footer{background:#06152b;color:#aebacb;padding:2rem 0;font-size:.9rem}
+.footer-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+
+@media(max-width:860px){
+  .grid-3{grid-template-columns:1fr 1fr}
+  .cta-grid{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .grid-3{grid-template-columns:1fr}
+  .nav-toggle{display:flex}
+  .nav-menu{position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;gap:0;max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .nav-menu.open{max-height:340px}
+  .nav-menu li{width:100%;padding:.2rem 1.25rem}
+  .nav-menu li:last-child{padding-bottom:1rem}
+}
