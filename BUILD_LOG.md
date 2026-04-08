@@ -495,3 +495,4 @@
 - 2026-04-06: tweak styles
 - 2026-04-06: tweak styles
 - 2026-04-07: site polish & fixes
+- 2026-04-08: tweak styles
