@@ -513,3 +513,4 @@
 - 2026-04-26: tweak styles
 - 2026-04-27: site polish & fixes
 - 2026-04-28: tweak styles
+- 2026-04-29: site polish & fixes
