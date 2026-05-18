@@ -255,3 +255,4 @@
 - 2026-05-15: tweak styles
 - 2026-05-16: site polish & fixes
 - 2026-05-17: tweak styles
+- 2026-05-18: site polish & fixes
