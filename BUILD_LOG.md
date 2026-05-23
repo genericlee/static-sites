@@ -258,3 +258,4 @@
 - 2026-05-18: site polish & fixes
 - 2026-05-19: tweak styles
 - 2026-05-20: site polish & fixes
+- 2026-05-22: site polish & fixes
