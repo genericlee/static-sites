@@ -537,3 +537,4 @@
 - 2026-05-28: tweak styles
 - 2026-05-28: tweak styles
 - 2026-05-29: site polish & fixes
+- 2026-05-30: tweak styles
