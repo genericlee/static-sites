@@ -539,3 +539,4 @@
 - 2026-05-29: site polish & fixes
 - 2026-05-30: tweak styles
 - 2026-05-31: site polish & fixes
+- 2026-06-02: site polish & fixes
