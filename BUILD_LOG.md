@@ -541,3 +541,4 @@
 - 2026-05-31: site polish & fixes
 - 2026-06-02: site polish & fixes
 - 2026-06-04: site polish & fixes
+- 2026-06-06: site polish & fixes
