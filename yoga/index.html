@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stillpoint Yoga Studio | Classes for Every Body</title>
+  <meta name="description" content="Stillpoint Yoga Studio offers vinyasa, restorative, and beginner-friendly yoga classes. Start with a free intro week and find your calm. Book today." />
+  <meta name="keywords" content="yoga studio, yoga classes, vinyasa, restorative yoga, beginner yoga, meditation, yoga near me" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.stillpointyoga.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Stillpoint Yoga Studio | Classes for Every Body" />
+  <meta property="og:description" content="Vinyasa, restorative, and beginner yoga. Free intro week." />
+  <meta property="og:url" content="https://www.stillpointyoga.com/" />
+  <meta property="og:image" content="https://www.stillpointyoga.com/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExerciseGym",
+    "name": "Stillpoint Yoga Studio",
+    "url": "https://www.stillpointyoga.com/",
+    "telephone": "+1-555-0199",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7 Linden Court",
+      "addressLocality": "Boulder",
+      "addressRegion": "CO",
+      "postalCode": "80302",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a href="#home" class="brand">Still<span>point</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#classes">Classes</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#join" class="btn btn-primary nav-cta">Free Intro Week</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <p class="eyebrow">Welcome to your practice</p>
+        <h1>Find your stillpoint.</h1>
+        <p class="lede">Breathe, move, and reset with classes for every body and every level — taught by teachers who meet you where you are.</p>
+        <div class="hero-actions">
+          <a href="#join" class="btn btn-primary">Start Free Intro Week</a>
+          <a href="#schedule" class="btn btn-ghost">View Schedule</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="classes" aria-labelledby="classes-title">
+      <div class="container">
+        <h2 id="classes-title">Class Styles</h2>
+        <div class="grid grid-3" id="class-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="schedule" aria-labelledby="sched-title">
+      <div class="container">
+        <h2 id="sched-title">Weekly Schedule</h2>
+        <table class="schedule" id="schedule-table">
+          <thead><tr><th scope="col">Day</th><th scope="col">Time</th><th scope="col">Class</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="pricing" aria-labelledby="price-title">
+      <div class="container">
+        <h2 id="price-title">Membership &amp; Drop-ins</h2>
+        <div class="grid grid-3">
+          <article class="card price-card"><h3>Drop-in</h3><p class="amt">$22</p><p>Single class, any style.</p></article>
+          <article class="card price-card featured"><h3>Unlimited Monthly</h3><p class="amt">$129</p><p>All classes, cancel anytime.</p></article>
+          <article class="card price-card"><h3>10-Class Pack</h3><p class="amt">$180</p><p>Flexible, never expires.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" id="join" aria-labelledby="cta-title">
+      <div class="container cta-grid">
+        <div>
+          <h2 id="cta-title">Claim your free intro week</h2>
+          <p>Seven days of unlimited classes — no card required.</p>
+        </div>
+        <form class="lead-form" id="lead-form" novalidate>
+          <label for="name">Name<input type="text" id="name" name="name" required /></label>
+          <label for="email">Email<input type="email" id="email" name="email" required /></label>
+          <button type="submit" class="btn btn-primary">Start My Free Week</button>
+          <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; <span id="year"></span> Stillpoint Yoga Studio</p>
+      <p>7 Linden Court, Boulder, CO &middot; (555) 019-9000</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
